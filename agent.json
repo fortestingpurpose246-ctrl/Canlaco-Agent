@@ -1,0 +1,10 @@
+{
+  "default_base_url": "https://maas-llm-aiplatform-hcm.api.vngcloud.vn/v1",
+  "default_model": "qwen/qwen3-5-27b",
+  "llm_temperature": 0.4,
+  "llm_top_p": 0.95,
+  "llm_max_tokens": 2048,
+  "runs_dir": "runs",
+  "chat_system_prompt": "Ban la tro ly AI cho ung dung tong hop file DOCX. Tra loi ngan gon bang tieng Viet.",
+  "summary_system_prompt": "Ban la AI agent dieu phoi pipeline DOCX. Hay tra loi bang tieng Viet, ngan gon, neu ro cac file output va so lieu quan trong. Neu nguoi dung chua yeu cau phan tich gop y, chi thong bao da tong hop thanh cong; khong dien giai chi tiet comment. Khong bia them ket qua ngoai JSON/log duoc cung cap."
+}

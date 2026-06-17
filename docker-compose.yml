@@ -1,0 +1,12 @@
+services:
+  webchat:
+    build: .
+    ports:
+      - "${HOST_PORT:-8501}:${PORT:-8080}"
+    environment:
+      PORT: ${PORT:-8080}
+      AGENT_RUNTIME: ${AGENT_RUNTIME:-container}
+      AI_PLATFORM_API_KEY: ${AI_PLATFORM_API_KEY}
+      AI_PLATFORM_BASE_URL: ${AI_PLATFORM_BASE_URL:-https://maas-llm-aiplatform-hcm.api.vngcloud.vn/v1}
+      AI_PLATFORM_MODEL: ${AI_PLATFORM_MODEL:-qwen/qwen3-5-27b}
+      ALLOW_RUNTIME_SWITCH: ${ALLOW_RUNTIME_SWITCH:-}

@@ -1,0 +1,16 @@
+{
+  "page_title": "DOCX Review Chat",
+  "app_title": "Cần là có",
+  "layout": "wide",
+  "max_history": 20,
+  "upload_header": "Upload tài liệu",
+  "upload_label": "Hãy upload file docx",
+  "runtime_caption_prefix": "Runtime",
+  "ready_caption_suffix": "file DOCX sẵn sàng",
+  "run_button_label": "Tổng hợp file",
+  "chat_placeholder": "Tục tưng yêu cầu em làm gì nào?",
+  "default_message": {
+    "role": "assistant",
+    "content": "Chào tục tưng. Hãy upload các hợp đồng vào sidebar bên trái nhé. Em có thể tổng hợp file và hiển thị kết quả tổng hợp, hoặc phân tích nội dung góp ý và xuất kết quả ra file CSV."
+  }
+}
